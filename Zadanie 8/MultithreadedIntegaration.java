@@ -2,7 +2,7 @@ import java.util.function.Function;
 import java.util.function.DoubleUnaryOperator;
 import java.util.concurrent.atomic.AtomicInteger;
 
-public class MultithreadedIntegaration implements ParallelIntegaration {
+public class MultithreadedIntegaration implements ParallelIntegration {
 
     private volatile Function<Double, Double> f;
     private int threadNumber;

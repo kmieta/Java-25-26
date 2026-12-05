@@ -1,4 +1,3 @@
-package src;
 
 /**
  * Interfejs generatora tabel w SQLite.
